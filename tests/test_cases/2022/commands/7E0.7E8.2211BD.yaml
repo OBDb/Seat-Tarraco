@@ -1,14 +1,14 @@
 command_id: 7E0.7E8.2211BD
 test_cases:
 - expected_values:
-    TARRACO_PQ35_OIL_LVL_CRIT: 10.992
+    TARRACO_EOT_ECM: 1.7
   response: 7E8056211BD0ABC
 - expected_values:
-    TARRACO_PQ35_OIL_LVL_CRIT: 11.228
+    TARRACO_EOT_ECM: 7.6
   response: 7E8056211BD0AF7
 - expected_values:
-    TARRACO_PQ35_OIL_LVL_CRIT: 14.384
+    TARRACO_EOT_ECM: 86.5
   response: 7E8056211BD0E0C
 - expected_values:
-    TARRACO_PQ35_OIL_LVL_CRIT: 14.544
+    TARRACO_EOT_ECM: 90.5
   response: 7E8056211BD0E34
